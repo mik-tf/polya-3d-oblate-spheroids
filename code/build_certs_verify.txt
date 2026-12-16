@@ -1,0 +1,10 @@
+certificates found: 28
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+build verify_compact_cert -O0 fma_count=0
+build verify_compact_cert -O2 fma_count=0
+run verify_compact_cert_28 O0==O2 stdout sha256 identical 84e45048992a6b8f680321f010439a41fa4c73967c259f1eb7e0747523ce3cc3 (5437 bytes)
+verify_compact_cert -O2 summary:
+OK a100_cert_strip_23.json region=S23 cells=31 rects=19720 intervals=16 min_margin=2.392889e-03 sha256=34e2d6b732d5b74de29e0905baddb7b957a4b788101f551172be398a882b86da (matches recorded digest)
+OK a100_cert_strip_24.json region=S24 cells=7 rects=880 intervals=4 min_margin=6.094323e-03 sha256=522764ce12bd91f2959beb0aa23d1d6776e680dadfdf1fd00832707b64d7c919 (matches recorded digest)
+OK a100_cert_strip_26.json region=S26 cells=7 rects=276 intervals=4 min_margin=4.518296e-03 sha256=9ca559f6bf8cba3677fe6b8051a1b70e785b0c452ea8ebf76173c4b94f158329 (matches recorded digest)
+BUILD_CERTS (--verify): ALL PASS

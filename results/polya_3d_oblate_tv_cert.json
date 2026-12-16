@@ -1,0 +1,43 @@
+{
+  "certificate": "polya_3d_oblate_tv_cert",
+  "status": "CERTIFIED",
+  "interval_selftest_ok": true,
+  "sw_dM_dL_nonpositive": true,
+  "sw_dM_dL_max_hi": -0.0049601451417378992,
+  "sw_boxes_checked": 8192,
+  "hf3_strips": [
+    {"gamma_lo": "0/1", "gamma_hi": "1/50", "gl_double_hex": "0x0p+0", "gh_double_hex": "0x1.47ae147ae147bp-6", "I_dw_ub": 0.50000000000000012, "I_dw_ub_hex": "0x1.0000000000001p-1", "I_dw_riemann_ub": 0.50000000000000012, "V0_dw_ub": 0.5},
+    {"gamma_lo": "1/50", "gamma_hi": "9/200", "gl_double_hex": "0x1.47ae147ae147ap-6", "gh_double_hex": "0x1.70a3d70a3d70bp-5", "I_dw_ub": 0.48746343880547094, "I_dw_ub_hex": "0x1.f3299d9ea928ep-2", "I_dw_riemann_ub": 0.48839364229398058, "V0_dw_ub": 0.5},
+    {"gamma_lo": "9/200", "gamma_hi": "13/200", "gl_double_hex": "0x1.70a3d70a3d70ap-5", "gh_double_hex": "0x1.0a3d70a3d70a4p-4", "I_dw_ub": 0.47231822625339765, "I_dw_ub_hex": "0x1.e3a7639c4095dp-2", "I_dw_riemann_ub": 0.47400442865094467, "V0_dw_ub": 0.5},
+    {"gamma_lo": "13/200", "gamma_hi": "2/25", "gl_double_hex": "0x1.0a3d70a3d70a3p-4", "gh_double_hex": "0x1.47ae147ae147bp-4", "I_dw_ub": 0.46059488529851256, "I_dw_ub_hex": "0x1.d7a62f843f786p-2", "I_dw_riemann_ub": 0.46266531452224958, "V0_dw_ub": 0.5},
+    {"gamma_lo": "0/1", "gamma_hi": "2/25", "gl_double_hex": "0x0p+0", "gh_double_hex": "0x1.47ae147ae147bp-4", "I_dw_ub": 0.50000000000000012, "I_dw_ub_hex": "0x1.0000000000001p-1", "I_dw_riemann_ub": 0.50000000000000012, "V0_dw_ub": 0.5}
+  ],
+  "hf_strips": [
+    {"gamma_lo": "2/25", "gamma_hi": "1/10", "gl_double_hex": "0x1.47ae147ae147ap-4", "gh_double_hex": "0x1.999999999999ap-4", "I_dw_ub": 0.45201770870501629, "I_dw_ub_hex": "0x1.ceddbaf067523p-2", "I_dw_riemann_ub": 0.45429016552142926, "V0_dw_ub": 0.5},
+    {"gamma_lo": "1/10", "gamma_hi": "3/25", "gl_double_hex": "0x1.9999999999999p-4", "gh_double_hex": "0x1.eb851eb851eb9p-4", "I_dw_ub": 0.4408528139240095, "I_dw_ub_hex": "0x1.c36eeb889cdefp-2", "I_dw_riemann_ub": 0.44331562050371016, "V0_dw_ub": 0.5},
+    {"gamma_lo": "3/25", "gamma_hi": "3/20", "gl_double_hex": "0x1.eb851eb851eb8p-4", "gh_double_hex": "0x1.3333333333334p-3", "I_dw_ub": 0.42998109972590693, "I_dw_ub_hex": "0x1.b84cf724e22fap-2", "I_dw_riemann_ub": 0.43257159241443011, "V0_dw_ub": 0.5},
+    {"gamma_lo": "3/20", "gamma_hi": "1/5", "gl_double_hex": "0x1.3333333333333p-3", "gh_double_hex": "0x1.999999999999ap-3", "I_dw_ub": 0.41418552549269295, "I_dw_ub_hex": "0x1.a8204019deea4p-2", "I_dw_riemann_ub": 0.4168918526101792, "V0_dw_ub": 0.5},
+    {"gamma_lo": "1/5", "gamma_hi": "1/4", "gl_double_hex": "0x1.9999999999999p-3", "gh_double_hex": "0x1p-2", "I_dw_ub": 0.38909379067951189, "I_dw_ub_hex": "0x1.8e6e9a482e41ep-2", "I_dw_riemann_ub": 0.39187709792671305, "V0_dw_ub": 0.5},
+    {"gamma_lo": "1/4", "gamma_hi": "3/10", "gl_double_hex": "0x1p-2", "gh_double_hex": "0x1.3333333333334p-2", "I_dw_ub": 0.36535340931962324, "I_dw_ub_hex": "0x1.761f34420a1eep-2", "I_dw_riemann_ub": 0.36813652187912322, "V0_dw_ub": 0.5},
+    {"gamma_lo": "3/10", "gamma_hi": "7/20", "gl_double_hex": "0x1.3333333333333p-2", "gh_double_hex": "0x1.6666666666667p-2", "I_dw_ub": 0.34276794768190877, "I_dw_ub_hex": "0x1.5efe8f95a4b28p-2", "I_dw_riemann_ub": 0.34550918230745137, "V0_dw_ub": 0.5},
+    {"gamma_lo": "7/20", "gamma_hi": "2/5", "gl_double_hex": "0x1.6666666666666p-2", "gh_double_hex": "0x1.999999999999ap-2", "I_dw_ub": 0.32116209810410896, "I_dw_ub_hex": "0x1.48deb790499dfp-2", "I_dw_riemann_ub": 0.32383591074188134, "V0_dw_ub": 0.5},
+    {"gamma_lo": "2/5", "gamma_hi": "9/20", "gl_double_hex": "0x1.9999999999999p-2", "gh_double_hex": "0x1.ccccccccccccdp-2", "I_dw_ub": 0.30037593777898342, "I_dw_ub_hex": "0x1.3395bff510734p-2", "I_dw_riemann_ub": 0.30296489275009054, "V0_dw_ub": 0.5},
+    {"gamma_lo": "9/20", "gamma_hi": "1/2", "gl_double_hex": "0x1.cccccccccccccp-2", "gh_double_hex": "0x1p-1", "I_dw_ub": 0.2802596364784214, "I_dw_ub_hex": "0x1.1efc61d441325p-2", "I_dw_riemann_ub": 0.28275060717440532, "V0_dw_ub": 0.5},
+    {"gamma_lo": "1/2", "gamma_hi": "11/20", "gl_double_hex": "0x1p-1", "gh_double_hex": "0x1.199999999999ap-1", "I_dw_ub": 0.26066814597051458, "I_dw_ub_hex": "0x1.0aec97283591ep-2", "I_dw_riemann_ub": 0.26305029262729185, "V0_dw_ub": 0.5},
+    {"gamma_lo": "11/20", "gamma_hi": "3/5", "gl_double_hex": "0x1.1999999999999p-1", "gh_double_hex": "0x1.3333333333334p-1", "I_dw_ub": 0.24145528942575928, "I_dw_ub_hex": "0x1.ee801c5c3d226p-3", "I_dw_riemann_ub": 0.24371884416022938, "V0_dw_ub": 0.5},
+    {"gamma_lo": "3/5", "gamma_hi": "13/20", "gl_double_hex": "0x1.3333333333333p-1", "gh_double_hex": "0x1.4cccccccccccdp-1", "I_dw_ub": 0.2224663905197617, "I_dw_ub_hex": "0x1.c79c757deeadp-3", "I_dw_riemann_ub": 0.22460181192034648, "V0_dw_ub": 0.5},
+    {"gamma_lo": "13/20", "gamma_hi": "7/10", "gl_double_hex": "0x1.4ccccccccccccp-1", "gh_double_hex": "0x1.6666666666667p-1", "I_dw_ub": 0.20352797788895389, "I_dw_ub_hex": "0x1.a0d346c6d521ap-3", "I_dw_riemann_ub": 0.20552524020326766, "V0_dw_ub": 0.5},
+    {"gamma_lo": "7/10", "gamma_hi": "3/4", "gl_double_hex": "0x1.6666666666666p-1", "gh_double_hex": "0x1.8p-1", "I_dw_ub": 0.18443176899430184, "I_dw_ub_hex": "0x1.79b75d0164419p-3", "I_dw_riemann_ub": 0.18627961630957796, "V0_dw_ub": 0.5},
+    {"gamma_lo": "3/4", "gamma_hi": "4/5", "gl_double_hex": "0x1.8p-1", "gh_double_hex": "0x1.999999999999ap-1", "I_dw_ub": 0.16490698607358637, "I_dw_ub_hex": "0x1.51bac1008b399p-3", "I_dw_riemann_ub": 0.16659196043069538, "V0_dw_ub": 0.5},
+    {"gamma_lo": "4/5", "gamma_hi": "17/20", "gl_double_hex": "0x1.9999999999999p-1", "gh_double_hex": "0x1.b333333333334p-1", "I_dw_ub": 0.14456672036365099, "I_dw_ub_hex": "0x1.281298c06a34ap-3", "I_dw_riemann_ub": 0.14607163345851307, "V0_dw_ub": 0.5},
+    {"gamma_lo": "17/20", "gamma_hi": "9/10", "gl_double_hex": "0x1.b333333333333p-1", "gh_double_hex": "0x1.ccccccccccccdp-1", "I_dw_ub": 0.1227881802390884, "I_dw_ub_hex": "0x1.f6f0bd276553dp-4", "I_dw_riemann_ub": 0.12408925421400788, "V0_dw_ub": 0.5},
+    {"gamma_lo": "9/10", "gamma_hi": "22913/25000", "gl_double_hex": "0x1.cccccccccccccp-1", "gh_double_hex": "0x1.d5421c044284ep-1", "I_dw_ub": 0.098384403864472795, "I_dw_ub_hex": "0x1.92fb86508cc41p-4", "I_dw_riemann_ub": 0.099444700106721643, "V0_dw_ub": 0.5},
+    {"gamma_lo": "22913/25000", "gamma_hi": "23/25", "gl_double_hex": "0x1.d5421c044284dp-1", "gh_double_hex": "0x1.d70a3d70a3d71p-1", "I_dw_ub": 0.08934441793285268, "I_dw_ub_hex": "0x1.6df46991a0cd3p-4", "I_dw_riemann_ub": 0.090312535810411849, "V0_dw_ub": 0.5},
+    {"gamma_lo": "23/25", "gamma_hi": "47/50", "gl_double_hex": "0x1.d70a3d70a3d7p-1", "gh_double_hex": "0x1.e147ae147ae15p-1", "I_dw_ub": 0.087350680705424636, "I_dw_ub_hex": "0x1.65c9d3ce9c359p-4", "I_dw_riemann_ub": 0.088298269595569829, "V0_dw_ub": 0.5},
+    {"gamma_lo": "47/50", "gamma_hi": "24/25", "gl_double_hex": "0x1.e147ae147ae14p-1", "gh_double_hex": "0x1.eb851eb851eb9p-1", "I_dw_ub": 0.075098287074618437, "I_dw_ub_hex": "0x1.339a42ef89a62p-4", "I_dw_riemann_ub": 0.075918238505833055, "V0_dw_ub": 0.5},
+    {"gamma_lo": "24/25", "gamma_hi": "49/50", "gl_double_hex": "0x1.eb851eb851eb8p-1", "gh_double_hex": "0x1.f5c28f5c28f5dp-1", "I_dw_ub": 0.06087720912666645, "I_dw_ub_hex": "0x1.f2b4c2c8aa459p-5", "I_dw_riemann_ub": 0.061546123826828378, "V0_dw_ub": 0.5},
+    {"gamma_lo": "49/50", "gamma_hi": "99/100", "gl_double_hex": "0x1.f5c28f5c28f5cp-1", "gh_double_hex": "0x1.fae147ae147afp-1", "I_dw_ub": 0.042741177727703903, "I_dw_ub_hex": "0x1.5e22bf110e6eep-5", "I_dw_riemann_ub": 0.04321375792729422, "V0_dw_ub": 0.5},
+    {"gamma_lo": "99/100", "gamma_hi": "199/200", "gl_double_hex": "0x1.fae147ae147aep-1", "gh_double_hex": "0x1.fd70a3d70a3d8p-1", "I_dw_ub": 0.030116068125699818, "I_dw_ub_hex": "0x1.ed6bf1ebc678bp-6", "I_dw_riemann_ub": 0.030450084286379461, "V0_dw_ub": 0.5},
+    {"gamma_lo": "199/200", "gamma_hi": "1/1", "gl_double_hex": "0x1.fd70a3d70a3d7p-1", "gh_double_hex": "0x1p+0", "I_dw_ub": 0.021257881175545692, "I_dw_ub_hex": "0x1.5c4a041b99277p-6", "I_dw_riemann_ub": 0.021494013404233605, "V0_dw_ub": 0.5}
+  ]
+}

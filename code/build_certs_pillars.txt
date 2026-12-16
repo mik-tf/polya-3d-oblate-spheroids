@@ -1,0 +1,19 @@
+certificates found: 28
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+build polya_3d_oblate_ball_transfer_cert -O0 fma_count=0
+build polya_3d_oblate_ball_transfer_cert -O2 fma_count=0
+build polya_3d_oblate_pancake_cert -O0 fma_count=0
+build polya_3d_oblate_pancake_cert -O2 fma_count=0
+build polya_3d_oblate_osc_cert -O0 fma_count=0
+build polya_3d_oblate_osc_cert -O2 fma_count=0
+build polya_3d_oblate_tv_cert -O0 fma_count=0
+build polya_3d_oblate_tv_cert -O2 fma_count=0
+build polya_3d_oblate_fast_compact_bench -O0 fma_count=0
+build polya_3d_oblate_fast_compact_bench -O2 fma_count=0
+run polya_3d_oblate_ball_transfer_cert_ O0==O2 stdout sha256 identical d41b5449ebae4a33592a2932ddd802e095d944cfd8956aa96ea9fc57a56e3889 (1593 bytes)
+run polya_3d_oblate_pancake_cert_ O0==O2 stdout sha256 identical 25a696b881a0a09492f40b2216ea39a14d7baf00b10a22f13c6ae97f441d7d5d (1018 bytes)
+run polya_3d_oblate_osc_cert___selftest O0==O2 stdout sha256 identical 0354b1bd1ef68d9c81d6141dd616fed49e51a1ab6c74e1148329cf92287482bd (211 bytes)
+run polya_3d_oblate_tv_cert___selftest O0==O2 stdout sha256 identical 51ae825abc37f17a420d4bcf2181e79ce7e816e2848a00a22349dee12927b29b (102 bytes)
+pinned polya_3d_oblate_ball_transfer_cert stdout == results/polya_3d_oblate_ball_transfer_cert.json
+pinned polya_3d_oblate_pancake_cert stdout == results/polya_3d_oblate_pancake_cert.json
+BUILD_CERTS (--pillars): ALL PASS

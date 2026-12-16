@@ -1,0 +1,33 @@
+{
+  "title": "Pólya's Conjecture for Three-Dimensional Oblate Spheroids: Certified Pillars, Compact Closure and a Lean 4 Assembly",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25026359",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "description": "A computer-assisted proof that every three-dimensional oblate spheroid satisfies Pólya's inequality for Dirichlet eigenvalues, for every axis ratio and every energy. Analytic pillars (Faber-Krahn, a transfer from the ball, a cylinder and pancake floor, a Hellmann-Feynman high-frequency tail with interval-certified constants) cover all but a compact set, which is closed by 2,133,629 rectangles in twenty-eight regions, computed on a GPU and rechecked in exact rational arithmetic; the smallest certified margin is 1.229e-3. The case split, the seam cover and the table of all twenty-eight certificates, each bound by a SHA-256 digest, are checked in a standalone Lean 4 development with no Mathlib, no sorry and no native_decide.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Pólya's conjecture",
+    "Dirichlet Laplacian",
+    "eigenvalue counting function",
+    "oblate spheroid",
+    "Hellmann-Feynman theorem",
+    "interval arithmetic",
+    "GPU certification",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

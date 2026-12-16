@@ -1,0 +1,6 @@
+name = "polya_3d_oblate"
+version = "0.1.0"
+defaultTargets = ["Polya3DOblate"]
+
+[[lean_lib]]
+name = "Polya3DOblate"

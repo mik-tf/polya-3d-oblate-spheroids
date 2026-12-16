@@ -1,0 +1,15 @@
+{
+  "certificate": "polya_3d_oblate_pancake_p2",
+  "method": "C99 fenv directed rounding, zero libm transcendentals, enclosing cylinder (FLPS 2D) + elementary Prufer coaxial annular slicing",
+  "interval_selftest_ok": true,
+  "p2a_cylinder": {
+    "gamma_min": 0.0, "gamma_max": 1.0, "x_max_certified": "12.15",
+    "cells": 7987, "min_rel_margin": 0.001429510
+  },
+  "p2b_bands": [
+    {"name": "uniform_tiny_gamma", "gamma_lo": "0", "gamma_hi": "0.02", "x_lo": "12.14", "x_hi": "65.0", "K": 8, "cells": 840, "min_rel_margin": 0.001919206},
+    {"name": "grid_band_1", "gamma_lo": "0.02", "gamma_hi": "0.045", "x_lo": "12.14", "x_hi": "44.0", "K": 6, "cells": 2478, "min_rel_margin": 0.000006131},
+    {"name": "grid_band_2", "gamma_lo": "0.045", "gamma_hi": "0.065", "x_lo": "12.14", "x_hi": "24.0", "K": 4, "cells": 720, "min_rel_margin": 0.000055644},
+    {"name": "grid_band_3", "gamma_lo": "0.065", "gamma_hi": "0.080", "x_lo": "12.14", "x_hi": "16.0", "K": 3, "cells": 169, "min_rel_margin": 0.000200507}
+  ]
+}

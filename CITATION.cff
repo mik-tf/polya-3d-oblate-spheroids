@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Pólya's Conjecture for Three-Dimensional Oblate Spheroids: Certified Pillars, Compact Closure and a Lean 4 Assembly"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+date-released: "2026-12-16"
+version: "1.0"
+license: CC-BY-4.0
+keywords:
+  - "Pólya's conjecture"
+  - "Dirichlet Laplacian"
+  - "eigenvalue counting function"
+  - "oblate spheroid"
+  - "Hellmann-Feynman theorem"
+  - "interval arithmetic"
+  - "GPU certification"
+  - "Lean 4"

@@ -1,0 +1,34 @@
+certificates found: 28
+seam coverage script --full exit 0
+  a100_cert_pancake_1.json: full exact recheck ok: 63 cells, 1825 rects, 32 elementary intervals, min rect margin 4.152982e-02
+  a100_cert_pancake_2.json: full exact recheck ok: 31 cells, 796 rects, 16 elementary intervals, min rect margin 4.890614e-02
+  a100_cert_pancake_3.json: full exact recheck ok: 21 cells, 778 rects, 11 elementary intervals, min rect margin 3.864560e-02
+  a100_cert_strip_1.json: full exact recheck ok: 63 cells, 4907 rects, 32 elementary intervals, min rect margin 1.551849e-02
+  a100_cert_strip_2.json: full exact recheck ok: 63 cells, 5891 rects, 32 elementary intervals, min rect margin 1.284042e-02
+  a100_cert_strip_3.json: full exact recheck ok: 127 cells, 13313 rects, 64 elementary intervals, min rect margin 9.278767e-03
+  a100_cert_strip_4.json: full exact recheck ok: 255 cells, 39333 rects, 128 elementary intervals, min rect margin 5.950481e-03
+  a100_cert_strip_5.json: full exact recheck ok: 255 cells, 49320 rects, 128 elementary intervals, min rect margin 4.834839e-03
+  a100_cert_strip_6.json: full exact recheck ok: 255 cells, 58767 rects, 128 elementary intervals, min rect margin 4.012005e-03
+  a100_cert_strip_7.json: full exact recheck ok: 255 cells, 77547 rects, 128 elementary intervals, min rect margin 3.390714e-03
+  a100_cert_strip_8.json: full exact recheck ok: 255 cells, 84745 rects, 128 elementary intervals, min rect margin 2.922802e-03
+  a100_cert_strip_9.json: full exact recheck ok: 255 cells, 105249 rects, 128 elementary intervals, min rect margin 2.558044e-03
+  a100_cert_strip_10.json: full exact recheck ok: 255 cells, 117290 rects, 128 elementary intervals, min rect margin 2.268785e-03
+  a100_cert_strip_11.json: full exact recheck ok: 255 cells, 127956 rects, 128 elementary intervals, min rect margin 2.039420e-03
+  a100_cert_strip_12.json: full exact recheck ok: 255 cells, 147804 rects, 128 elementary intervals, min rect margin 1.840270e-03
+  a100_cert_strip_13.json: full exact recheck ok: 255 cells, 166716 rects, 128 elementary intervals, min rect margin 1.687398e-03
+  a100_cert_strip_14.json: full exact recheck ok: 255 cells, 183917 rects, 128 elementary intervals, min rect margin 1.552252e-03
+  a100_cert_strip_15.json: full exact recheck ok: 255 cells, 194046 rects, 128 elementary intervals, min rect margin 1.422088e-03
+  a100_cert_strip_16.json: full exact recheck ok: 255 cells, 197942 rects, 128 elementary intervals, min rect margin 1.337697e-03
+  a100_cert_strip_17.json: full exact recheck ok: 255 cells, 222782 rects, 128 elementary intervals, min rect margin 1.237497e-03
+  a100_cert_strip_18.json: full exact recheck ok: 255 cells, 218448 rects, 128 elementary intervals, min rect margin 1.229261e-03
+  a100_cert_strip_19.json: full exact recheck ok: 31 cells, 28897 rects, 16 elementary intervals, min rect margin 1.864072e-03
+  a100_cert_strip_20.json: full exact recheck ok: 7 cells, 4581 rects, 4 elementary intervals, min rect margin 2.255547e-03
+  a100_cert_strip_21.json: full exact recheck ok: 63 cells, 35194 rects, 32 elementary intervals, min rect margin 1.936438e-03
+  a100_cert_strip_22.json: full exact recheck ok: 31 cells, 24709 rects, 16 elementary intervals, min rect margin 2.126969e-03
+  a100_cert_strip_23.json: full exact recheck ok: 31 cells, 19720 rects, 16 elementary intervals, min rect margin 2.392889e-03
+  a100_cert_strip_24.json: full exact recheck ok: 7 cells, 880 rects, 4 elementary intervals, min rect margin 6.094323e-03
+  a100_cert_strip_26.json: full exact recheck ok: 7 cells, 276 rects, 4 elementary intervals, min rect margin 4.518296e-03
+P4 (A100 FP64 certs): 28/28 gaps closed, S25 closed by P1: True, tightest margin 1.229261e-03
+COMPLETE PROOF (P0+P1+P2+P3+P4): True
+repro seam coverage == results/polya_3d_oblate_seam_coverage.json (parsed JSON identical)
+BUILD_CERTS (--seam): ALL PASS

@@ -1,0 +1,45 @@
+info: polya_3d_oblate: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/18] Built Polya3DOblate.OrderedField (2.4s)
+✔ [4/18] Built Polya3DOblate.WeylCounting (617ms)
+✔ [6/18] Built Polya3DOblate.PillarTransfer (663ms)
+✔ [8/18] Built Polya3DOblate.StripTable (41s)
+✔ [10/18] Built Polya3DOblate.Strips15to26 (23s)
+✔ [12/18] Built Polya3DOblate.SeamCover (1.0s)
+✔ [14/18] Built Polya3DOblate.MasterAssembly (806ms)
+ℹ [16/18] Built Polya3DOblate (534ms)
+info: Polya3DOblate.lean:9:0: 'Polya3DOblate.cube_mono' does not depend on any axioms
+info: Polya3DOblate.lean:10:0: 'Polya3DOblate.rect_closes' does not depend on any axioms
+info: Polya3DOblate.lean:11:0: 'Polya3DOblate.cell_lemma' does not depend on any axioms
+info: Polya3DOblate.lean:12:0: 'Polya3DOblate.faber_krahn_zero' does not depend on any axioms
+info: Polya3DOblate.lean:13:0: 'Polya3DOblate.chain_cover' does not depend on any axioms
+info: Polya3DOblate.lean:14:0: 'Polya3DOblate.oblate_box_monotonicity' does not depend on any axioms
+info: Polya3DOblate.lean:15:0: 'Polya3DOblate.oblate_ball_transfer' does not depend on any axioms
+info: Polya3DOblate.lean:16:0: 'Polya3DOblate.ball_table_antitone' depends on axioms: [propext]
+info: Polya3DOblate.lean:17:0: 'Polya3DOblate.s25_ball_closure' does not depend on any axioms
+info: Polya3DOblate.lean:18:0: 'Polya3DOblate.s25_ecc_bound' does not depend on any axioms
+info: Polya3DOblate.lean:19:0: 'Polya3DOblate.tail_radii_count' does not depend on any axioms
+info: Polya3DOblate.lean:20:0: 'Polya3DOblate.tail_radii_le_1021' does not depend on any axioms
+info: Polya3DOblate.lean:21:0: 'Polya3DOblate.tail_radii_max_attained' does not depend on any axioms
+info: Polya3DOblate.lean:22:0: 'Polya3DOblate.hf3_margins_pos' does not depend on any axioms
+info: Polya3DOblate.lean:23:0: 'Polya3DOblate.certified_count' does not depend on any axioms
+info: Polya3DOblate.lean:24:0: 'Polya3DOblate.certified_28_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Polya3DOblate.lean:25:0: 'Polya3DOblate.certified_rects_total' does not depend on any axioms
+info: Polya3DOblate.lean:26:0: 'Polya3DOblate.seam_pins_count' does not depend on any axioms
+info: Polya3DOblate.lean:27:0: 'Polya3DOblate.seam_pin_windows_nonempty' does not depend on any axioms
+info: Polya3DOblate.lean:28:0: 'Polya3DOblate.strips_15_26_drop_in_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Polya3DOblate.lean:29:0: 'Polya3DOblate.seam_breakpoint_count' does not depend on any axioms
+info: Polya3DOblate.lean:30:0: 'Polya3DOblate.seam_strictly_increasing' depends on axioms: [propext]
+info: Polya3DOblate.lean:31:0: 'Polya3DOblate.seam_starts_at_zero' depends on axioms: [propext]
+info: Polya3DOblate.lean:32:0: 'Polya3DOblate.seam_ends_at_one' depends on axioms: [propext]
+info: Polya3DOblate.lean:33:0: 'Polya3DOblate.seam_denominators_pos' does not depend on any axioms
+info: Polya3DOblate.lean:34:0: 'Polya3DOblate.certified_on_seam' depends on axioms: [propext]
+info: Polya3DOblate.lean:35:0: 'Polya3DOblate.thin_on_seam' depends on axioms: [propext]
+info: Polya3DOblate.lean:36:0: 'Polya3DOblate.s25_on_seam' depends on axioms: [propext]
+info: Polya3DOblate.lean:37:0: 'Polya3DOblate.seam_every_interval_owned' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Polya3DOblate.lean:38:0: 'Polya3DOblate.seam_owner_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Polya3DOblate.lean:39:0: 'Polya3DOblate.seam_owner_matches_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Polya3DOblate.lean:40:0: 'Polya3DOblate.strip_tails_match_pass17' depends on axioms: [propext]
+info: Polya3DOblate.lean:41:0: 'Polya3DOblate.polya_3d_oblate_master_assembly' does not depend on any axioms
+info: Polya3DOblate.lean:42:0: 'Polya3DOblate.concrete_rat_consistency_witness' depends on axioms: [propext, Quot.sound]
+Build completed successfully (18 jobs).

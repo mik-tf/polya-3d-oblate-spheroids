@@ -1,0 +1,17 @@
+{
+  "certificate": "polya_3d_oblate_ball_transfer",
+  "method": "C99 fenv directed rounding, interval arccos via half-angle atan series, FLPS (3.2) zero bound, geometric mu grid",
+  "interval_selftest_ok": true,
+  "mu_start": 9.8, "mu_top": 40000.0, "grid_ratio_h": 0.0005, "cells": 16633,
+  "max_U_over_W_cellwise": 0.985307350, "at_mu": 35912.149538,
+  "rows": [
+    {"e_max": 0.05, "gamma_lo": 0.99874921777190883, "mu_certified": 40006.769387, "lambda_covered_all_e": 39973.402, "max_ratio_in_range": 0.985307350},
+    {"e_max": 0.10, "gamma_lo": 0.99498743710661985, "mu_certified": 40006.769387, "lambda_covered_all_e": 39872.966, "max_ratio_in_range": 0.985307350},
+    {"e_max": 0.15, "gamma_lo": 0.98868599666425938, "mu_certified": 40006.769387, "lambda_covered_all_e": 39704.439, "max_ratio_in_range": 0.985307350},
+    {"e_max": 0.20, "gamma_lo": 0.97979589711327119, "mu_certified": 21665.085429, "lambda_covered_all_e": 21372.278, "max_ratio_in_range": 0.979413780},
+    {"e_max": 0.25, "gamma_lo": 0.96824583655185414, "mu_certified": 8618.684144, "lambda_covered_all_e": 8435.251, "max_ratio_in_range": 0.968220237},
+    {"e_max": 0.30, "gamma_lo": 0.95393920141694554, "mu_certified": 3941.762590, "lambda_covered_all_e": 3819.773, "max_ratio_in_range": 0.951926583},
+    {"e_max": 0.35, "gamma_lo": 0.93674969975975963, "mu_certified": 1665.030446, "lambda_covered_all_e": 1594.059, "max_ratio_in_range": 0.930436343},
+    {"e_max": 0.40, "gamma_lo": 0.91651513899116787, "mu_certified": 1045.462891, "lambda_covered_all_e": 986.434, "max_ratio_in_range": 0.911184862}
+  ]
+}
