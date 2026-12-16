@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; Dirichlet Laplacian; eigenvalue counting function; oblate spheroid; oblate spheroidal wave functions; Hellmann-Feynman theorem; interval arithmetic; GPU certification; Lean 4.
 
-*Version 1.0.1, 2026-12-16. A DOI will be assigned on archival release. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.2, 2026-12-16. Concept DOI: https://doi.org/10.5281/zenodo.25262622. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -407,3 +407,13 @@ Claude (Anthropic), Gemini (Google), and the open-weight models gpt-oss-120b (Op
 [TW26] Q. Tang, Z. Wang, "Strict Dirichlet Pólya Inequality for Simply Connected Planar Domains", arXiv:2610.13139 (2026).
 
 [Wat44] G. N. Watson, "A Treatise on the Theory of Bessel Functions", 2nd ed., Cambridge University Press, Cambridge, 1944.
+
+\newpage
+
+# Version history {#sec.history .unnumbered}
+
+**Version 1.0.2 (16 December 2026).** The repository link is added to the citation file, and the version line now gives the concept DOI. No theorem, constant or threshold changed.
+
+**Version 1.0.1 (16 December 2026).** Concept DOI stamped.
+
+**Version 1.0 (15 December 2026).** First public version.

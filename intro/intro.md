@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya conjecture; drum eigenvalues; oblate spheroids; Weyl volume law; separation of variables; pancake limit; certified computation; Lean 4.
 
-*Version 1.0, 2026-12-16. A DOI will be assigned on archival release. This text is licensed under CC BY 4.0.*
+*Version 1.0, 2026-12-16. Concept DOI of the paper: https://doi.org/10.5281/zenodo.25262622. This text is licensed under CC BY 4.0.*
 
 # The question {#sec.question}
 

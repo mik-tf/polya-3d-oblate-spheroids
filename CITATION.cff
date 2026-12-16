@@ -8,8 +8,9 @@ authors:
     orcid: "https://orcid.org/0009-0003-0017-7658"
     affiliation: "Independent researcher"
 date-released: "2026-12-16"
-version: "1.0.1"
+version: "1.0.2"
 doi: "10.5281/zenodo.25262622"
+repository-code: "https://github.com/mik-tf/polya-3d-oblate-spheroids"
 license: CC-BY-4.0
 keywords:
   - "Pólya's conjecture"
