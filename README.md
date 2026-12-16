@@ -2,7 +2,9 @@
 
 A computer-assisted proof that every three-dimensional oblate spheroid satisfies Pólya's inequality for Dirichlet eigenvalues. The proof combines analytic pillars (Faber-Krahn, a transfer from the ball, a cylinder and pancake floor, a Hellmann-Feynman high-frequency tail) with a compact closure of 2,133,629 rectangles in twenty-eight regions, computed on a GPU and rechecked in exact rational arithmetic, and a standalone Lean 4 assembly of the case split.
 
-Version 1.0, 2026-12-16. A DOI will be assigned on archival release.
+Version 1.0.1, 2026-12-16. A DOI will be assigned on archival release.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25262622.svg)](https://doi.org/10.5281/zenodo.25262622)
 
 ## Main Result
 

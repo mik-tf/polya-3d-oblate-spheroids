@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; Dirichlet Laplacian; eigenvalue counting function; oblate spheroid; oblate spheroidal wave functions; Hellmann-Feynman theorem; interval arithmetic; GPU certification; Lean 4.
 
-*Version 1.0, 2026-12-16. A DOI will be assigned on archival release. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-16. A DOI will be assigned on archival release. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -349,7 +349,7 @@ Pólya proved (P) for tiling domains in the plane [Pol61]. Filonov, Levitin, Pol
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/polya-3d-oblate-spheroids; the archived DOI is added in version 1.0.1. The repository contains:
+The code and data are archived at https://github.com/mik-tf/polya-3d-oblate-spheroids (DOI: 10.5281/zenodo.25262622). The repository contains:
 
 - `code/`: the C99 pillar programs, the matching-constant program, the high-frequency interval certificate, the GPU kernel, the seam verifier, the C99 compact verifier and the figure script.
 - `results/`: the pillar certificates, the twenty-eight compact certificates with the digest table `sha256_a100_certs.json`.
