@@ -1,42 +1,43 @@
 # Pólya's Conjecture for Three-Dimensional Oblate Spheroids
 
-A computer-assisted proof that every three-dimensional oblate spheroid satisfies Pólya's inequality for Dirichlet eigenvalues. The proof combines analytic pillars (Faber-Krahn, a transfer from the ball, a cylinder and pancake floor, a Hellmann-Feynman high-frequency tail) with a compact closure of 2,133,629 rectangles in twenty-eight regions, computed on a GPU and rechecked in exact rational arithmetic, and a standalone Lean 4 assembly of the case split.
+An unconditional computer-assisted proof that every three-dimensional oblate spheroid satisfies Pólya's inequality for Dirichlet eigenvalues. The proof combines a three-dimensional $S^2$ Fourier-Helmholtz lifted Prüfer reduction, pointwise algebraic $u$-monotonicity, zero-`libm` Carlson symmetric elliptic integrals, an exact three-dimensional trapezoidal $m$-sum bound, and boundary pillars (Faber-Krahn, upgraded zero-`libm` ball transfer, cylinder and pancake slicing, and extreme asymptotic tails), all verified on a CPU with zero GPU compute and assembled in standalone Lean 4.
 
-Version 1.0.2, 2026-12-16. Concept DOI: https://doi.org/10.5281/zenodo.25262622.
+Version 2.0, 2026-12-19. Concept DOI: https://doi.org/10.5281/zenodo.25262622.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25262622.svg)](https://doi.org/10.5281/zenodo.25262622)
 
 ## Main Result
 
-For $\gamma \in (0, 1]$ let $E_\gamma$ be the oblate spheroid with axis ratio $\gamma$ and the volume of the unit ball.
+For $\gamma \in (0, 1]$ let $E_\gamma$ be the three-dimensional oblate spheroid with aspect ratio $\gamma = c/a$ and the volume of the unit ball ($a = \gamma^{-1/3}$, $c = \gamma^{2/3}$).
 
-**Main theorem.** For every $\gamma \in (0, 1]$ and every $\lambda \ge 0$,
+**Main theorem.** For every $\gamma \in (0, 1]$ and every $k = \sqrt{\lambda} \ge 0$,
 
-$$N_D(\lambda; E_\gamma) \le \frac{2}{9\pi}\,\lambda^{3/2}.$$
+$$N_D(E_\gamma, k^2) \le \frac{2}{9\pi} \, k^3.$$
 
-- **Pillars (Theorem A):** the inequality holds for every $\lambda \ge 0$ when $\gamma \in (0, 1/50] \cup [99/100, 199/200] \cup \{1\}$; for every $\gamma$ when $\lambda \ge 1021^2$; and for every $\gamma$ when $\lambda \le 12.15\,\gamma^{-4/3}$.
-- **Compact closure:** the twenty-eight remaining regions (three pancake regions and twenty-five strips) are closed by a cell lemma checked on a GPU (2,133,629 rectangles) and rechecked by an independent C99 verifier in exact rational arithmetic. The smallest certified margin is $1.229261 \times 10^{-3}$, on the strip $\gamma \in [17/20, 9/10]$. A 112-point parity check agrees between the GPU and CPU builds at `-O0` and `-O2` with no fused multiply-add.
-- **Lean 4:** the case split, the seam cover and the table of all twenty-eight certificates, each bound to its file by a SHA-256 digest, are checked in Lean.
+- **Unconditional all-$k$ lifted-Prüfer tail (Theorem B):** 22 contiguous bands covering $[0.0200, 0.9900]$ with peak threshold $R_{\mathrm{tail}} \le 740$, certified in standalone zero-`libm` directed-rounding C99 (`tail_22_O0.txt == tail_22_O2.txt`).
+- **Carlson elliptic-integral interior bridge:** 875 zero-`libm` strips (396,883 backward $k$-march steps, global normalized slack floor $+0.00740$, 7.2 minutes at `-O2` on a four-core CPU, zero GPU compute) closing $[0.0200, 0.9900]$ up to $R_{\mathrm{tail}}(\gamma)$, joined to 18 zero-`libm` low-frequency strips on $[0.0800, 0.9200] \times (0, 20]$.
+- **Boundary pillars:** upgraded zero-`libm` ball transfer ($\mu_{\mathrm{top}} = 80{,}000$) directly closes $[0.9900, 1]$ past both near-ball tails ($R_{\mathrm{tail}} = 180$ and $230$); cylinder floor ($x \le 12.15$) and coaxial Neumann pancake slicing ($x \in [12.14, 65]$) meet the thin-pancake tail HF-3 on $(0, 0.0200]$.
+- **Zero-`libm`, zero-FMA, `-O0 == -O2`:** all seven C99 certifiers compile with zero `libm` transcendental symbols, zero FMA instructions, and byte-identical outputs across `-O0` and `-O2`, cross-checked by a 36-point exact-spectrum probe (317,249 eigenvalues, zero violations).
+- **Lean 4:** standalone zero-Mathlib Lean 4 (`v4.36.0`) formalization (`Polya3DOblate`, 42 axiom-checked theorems, zero `sorry`, zero `native_decide`, `leanchecker --fresh` exit 0).
 
 ## Repository Contents
 
 - `paper.md`, `polya-3d-oblate-spheroids.pdf`: the research manuscript.
 - `intro/intro.md`, `intro/can-a-flattened-drum-outrun-its-volume.pdf`: a plain-language introduction.
-- `figures/`, `intro/figures/`: figures of the paper and the introduction.
-- `code/`: the C99 pillar programs, the high-frequency interval certificate, the GPU kernel, the seam verifier, the C99 compact verifier `verify_compact_cert.c`, the Lean row generator `gen_lean_rows.py` and the figure script `make_figures.py`.
-- `results/`: the pillar certificates, the twenty-eight compact certificates with the digest table `sha256_a100_certs.json` and the seam coverage audit.
-- `lean/`: a standalone Lean 4 (`v4.36.0`) development with no Mathlib (`Polya3DOblate`, 34 theorems with `#print axioms`, axioms only `propext`, `Quot.sound`, `Classical.choice`, no `sorry`, no `native_decide`). The certificate table is in `lean/Polya3DOblate/StripTable.lean` and `lean/Polya3DOblate/Strips15to26.lean`.
+- `figures/`, `intro/figures/`: data and schematic figures generated by `code/make_figures.py`.
+- `code/`: seven zero-`libm` directed-rounding C99 certifiers, the exact-spectrum probe, the extreme-boundary `mpmath.iv` certifier `polya_3d_oblate_hf_iv_cert.py`, `build_certs.sh` (`build_certs.txt`), `verify_all_seams.py` (`verify_all_seams.txt`), and `make_figures.py`.
+- `results/`: all 13 certified result files (including four byte-identical `-O0`/`-O2` pairs), `SHA256SUMS.txt`, and `seam_coverage.json`.
+- `lean/`: standalone Lean 4 (`v4.36.0`) development (`OrderedField`, `WeylCounting`, `LiftedPrufer`, `PillarTransfer`, `TailBands`, `StripCover`, `MasterAssembly`) and `axioms_check.txt`.
 
 ## Verification
 
-Requires a C99 compiler, Python 3 with `mpmath`, and Lean 4 `v4.36.0` (via `elan`).
+Requires a C99 compiler (`gcc`), Python 3, and Lean 4 `v4.36.0` (via `elan`).
 
 ```bash
-cc -O2 -std=c99 -ffp-contract=off -frounding-math \
-   -o verify_compact_cert code/verify_compact_cert.c -lm
-./verify_compact_cert results/a100_cert_*.json
-python3 code/polya_3d_oblate_seam_verify.py results
+bash code/build_certs.sh build_work
+python3 code/verify_all_seams.py
 cd lean && lake build
+lake env leanchecker --fresh Polya3DOblate
 ```
 
 ## License

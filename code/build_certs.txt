@@ -1,0 +1,33 @@
+FMA polya_3d_oblate_ball_transfer_cert_O0: 0
+FMA polya_3d_oblate_ball_transfer_cert_O2: 0
+FMA polya_3d_oblate_pancake_cert_O0: 0
+FMA polya_3d_oblate_pancake_cert_O2: 0
+FMA polya_3d_oblate_osc_cert_O0: 0
+FMA polya_3d_oblate_osc_cert_O2: 0
+FMA polya_3d_oblate_tv_cert_O0: 0
+FMA polya_3d_oblate_tv_cert_O2: 0
+FMA polya_3d_oblate_tail_cert_O0: 0
+FMA polya_3d_oblate_tail_cert_O2: 0
+FMA polya_3d_oblate_bridge_cert_O0: 0
+FMA polya_3d_oblate_bridge_cert_O2: 0
+FMA polya_3d_oblate_lowk_cert_O0: 0
+FMA polya_3d_oblate_lowk_cert_O2: 0
+FMA polya_3d_oblate_exact_probe_O0: 0
+FMA polya_3d_oblate_exact_probe_O2: 0
+ball_transfer -O0 == -O2 == pinned SHA-256: 51683cbf705bbec638e009b77720498d54628eb3739fa8d545ceff0edfd3510e
+pancake_cert -O0 == -O2 == pinned SHA-256: 25a696b881a0a09492f40b2216ea39a14d7baf00b10a22f13c6ae97f441d7d5d
+osc_cert_selftest -O0 == -O2 SHA-256: 0354b1bd1ef68d9c81d6141dd616fed49e51a1ab6c74e1148329cf92287482bd
+tv_cert_selftest -O0 == -O2 SHA-256: 51ae825abc37f17a420d4bcf2181e79ce7e816e2848a00a22349dee12927b29b
+lowk_interior_18 -O0 == -O2 == pinned SHA-256: 6fcb7580255467bb5752ef43213b8e579986f28a0ec58a29dbf06408a2f135c8
+tail_980_990 -O0 == -O2 SHA-256: 3511f8a2a16c02eea69ccc3845564fdf594592feb836d5f400440c07aab9ae03
+bridge_9867_9900 -O0 == -O2 SHA-256: 241374f424ba385936bc2db9b885b8c81366f2083a35710ded744ea4ee2cdaca
+exact_probe_50_40 -O0 == -O2 SHA-256: 557d4c2dac0e68c61203ca31d4b924c3190d6363a729a5f8c5e7dbc12eeec2be
+OK 1-2: 13/13 SHA-256 digests match results/ and Lean StripCover.lean; 4/4 -O0==-O2 pairs byte-identical
+OK 3: Pillar 1 thin pancake (0, 1/50] closed (P2a x<=12.15, P2b [12.14,65], HF-3 x>=65, margin=0.01862)
+OK 4: Pillar 2 lifted-Prufer tail 22/22 bands contiguous on [0.02, 0.99], peak R_tail=740, min_margin=0.002283
+OK 5: Pillar 4 low-k interior 18/18 strips contiguous on [0.08, 0.92] x (0, 20], all reaching N_ub=0
+OK 6: Pillar 5 near-ball [0.99, 1] closed directly by P1 ball transfer (k<=268.3, 282.4) meeting HF tails (R=180, 230)
+OK 7: Pillar 3 bridge 875/875 strips (396883 steps, min_dk=0.0349, min_slack/k2=0.00740) close 834 elementary gamma intervals with 0 gaps
+OK 8: Exact-spectrum cross-check 36/36 points, 317249 eigenvalues, 0 violations
+VERIFY_ALL_SEAMS: ALL PASS (complete_proof=true)
+BUILD_CERTS_ALL_PASS

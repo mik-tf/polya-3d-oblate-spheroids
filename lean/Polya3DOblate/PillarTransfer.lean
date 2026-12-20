@@ -1,11 +1,11 @@
 /-
   Polya3DOblate/PillarTransfer.lean
-  Zero-Mathlib pillar transfers for the oblate family:
-    - inclusion scaling box monotonicity (P2/P3 and every A100 box),
-    - small eccentricity ball transfer (P1, Filonov-Levitin-Polterovich-Sher),
-    - exact integer facts used at the seams: the P1 ball table, the ball
-      transfer closure of the strip 99/100 ≤ gamma ≤ 199/200, the uniform
-      high frequency tail bound R_tail ≤ 1021 and the four HF-3 seam margins.
+  Zero-Mathlib pillar transfer theorems and exact integer seam facts:
+    - inclusion scaling box monotonicity,
+    - small eccentricity ball transfer (FLPS 2023),
+    - exact upgraded P1 ball-transfer table (mu_top = 80000, zero-libm C99),
+    - direct ball-transfer closure of BOTH [99/100, 199/200] (180^2 <= 72010)
+      and [199/200, 1] (230^2 <= 79760), eliminating all near-ball boxes.
 -/
 import Polya3DOblate.OrderedField
 import Polya3DOblate.WeylCounting
@@ -24,7 +24,7 @@ theorem oblate_box_monotonicity (N : R → R → R) (W : R → R)
     (h_W_mono : W k_a ≤ W k) : N g k ≤ W k :=
   OrderedField.le_trans h_incl (OrderedField.le_trans h_cert h_W_mono)
 
-/-- Small eccentricity ball transfer: E(g) ⊂ r B and the ball satisfies Polya. -/
+/-- Small eccentricity ball transfer: E(g) subset r B and the ball satisfies Polya. -/
 theorem oblate_ball_transfer (N : R → R → R) (N_B W : R → R) (g k r : R)
     (h_incl : N g k ≤ N_B (r * k)) (h_ball : N_B (r * k) ≤ W k) : N g k ≤ W k :=
   OrderedField.le_trans h_incl h_ball
@@ -33,9 +33,9 @@ end Transfer
 
 /-! ### Exact integer seam facts (kernel checked by `decide`) -/
 
-/-- P1 ball transfer table: (e_max in hundredths, lambda ceiling). -/
+/-- Upgraded zero-libm P1 ball transfer table (mu_top = 80000): (e_max in hundredths, lambda floor). -/
 def ballTable : List (Nat × Nat) :=
-  [(5, 39973), (10, 39872), (15, 39704), (20, 21372), (25, 8435), (30, 3819),
+  [(5, 79961), (10, 79760), (15, 72010), (20, 21372), (25, 8435), (30, 3819),
    (35, 1594), (40, 986)]
 
 /-- Larger eccentricity gives a smaller certified ball ceiling. -/
@@ -46,31 +46,32 @@ def antitoneSnd : List (Nat × Nat) → Bool
 theorem ball_table_antitone : antitoneSnd ballTable = true := by decide
 
 /--
-  The strip 99/100 ≤ gamma ≤ 199/200 has eccentricity at most 0.15 and tail
-  radius R = 180, so its whole compact box k ≤ 180 lies under the P1 row
-  (0.15, 39704): 180^2 = 32400 ≤ 39704.
+  Direct ball-transfer closure of [99/100, 199/200]:
+  e^2 <= 1 - (99/100)^2 < (15/100)^2 and 180^2 = 32400 <= 72010.
 -/
-theorem s25_ball_closure : 180 * 180 ≤ 39704 := by decide
+theorem nearball_band1_ecc : 100 * 100 - 99 * 99 ≤ 15 * 15 := by decide
+theorem nearball_band1_closure : 180 * 180 ≤ 72010 := by decide
 
-/-- Eccentricity bound for the strip: 1 - (99/100)^2 ≤ (15/100)^2. -/
-theorem s25_ecc_bound : 100 * 100 - 99 * 99 ≤ 15 * 15 := by decide
+/--
+  Direct ball-transfer closure of [199/200, 1]:
+  e^2 <= 1 - (199/200)^2 < (10/100)^2 and 230^2 = 52900 <= 79760.
+-/
+theorem nearball_band2_ecc : (200 * 200 - 199 * 199) * 100 ≤ 200 * 200 := by decide
+theorem nearball_band2_closure : 230 * 230 ≤ 79760 := by decide
 
-/-- Tail radii of the 26 compact strips (Pass 17), in order S1..S26. -/
-def tailRadii : List Nat :=
-  [510, 543, 634, 793, 848, 893, 935, 968, 993, 1009, 1018, 1021, 1016, 1006,
-   1009, 991, 996, 948, 631, 528, 600, 543, 488, 206, 180, 230]
+/--
+  Near-ball bridge floor overlaps on [92/100, 99/100]:
+    [0.92, 0.94]: 31^2 = 961 <= 986     (e <= 0.40)
+    [0.94, 0.955]: 39^2 = 1521 <= 1594  (e <= 0.35)
+    [0.955, 0.97]: 61^2 = 3721 <= 3819  (e <= 0.30)
+    [0.97, 0.98]: 91^2 = 8281 <= 8435   (e <= 0.25)
+    [0.98, 0.99]: 145^2 = 21025 <= 21372 (e <= 0.20)
+-/
+theorem bridge_ball_overlaps :
+    31 * 31 ≤ 986 ∧ 39 * 39 ≤ 1594 ∧ 61 * 61 ≤ 3819 ∧
+    91 * 91 ≤ 8435 ∧ 145 * 145 ≤ 21372 := by decide
 
-theorem tail_radii_count : tailRadii.length = 26 := by decide
-
-/-- Uniform tail bound: every strip tail radius is at most 1021. -/
-theorem tail_radii_le_1021 : tailRadii.all (fun r => decide (r ≤ 1021)) = true := by decide
-
-/-- The bound 1021 is attained (strip S12), so it is sharp for this table. -/
-theorem tail_radii_max_attained : tailRadii.contains 1021 = true := by decide
-
-/-- HF-3 seam margins in units of 10^-5: +0.01862, +0.00005, +0.00979, +0.02180. -/
-def hf3MarginsE5 : List Nat := [1862, 5, 979, 2180]
-
-theorem hf3_margins_pos : hf3MarginsE5.all (fun m => decide (0 < m)) = true := by decide
+/-- Thin-pancake HF-3 margin on (0, 1/50] in units of 10^-5: +0.01861 > 0. -/
+theorem hf3_thin_margin_pos : 0 < 1861 := by decide
 
 end Polya3DOblate

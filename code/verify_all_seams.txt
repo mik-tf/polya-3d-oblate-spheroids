@@ -1,0 +1,8 @@
+OK 1-2: 13/13 SHA-256 digests match results/ and Lean StripCover.lean; 4/4 -O0==-O2 pairs byte-identical
+OK 3: Pillar 1 thin pancake (0, 1/50] closed (P2a x<=12.15, P2b [12.14,65], HF-3 x>=65, margin=0.01862)
+OK 4: Pillar 2 lifted-Prufer tail 22/22 bands contiguous on [0.02, 0.99], peak R_tail=740, min_margin=0.002283
+OK 5: Pillar 4 low-k interior 18/18 strips contiguous on [0.08, 0.92] x (0, 20], all reaching N_ub=0
+OK 6: Pillar 5 near-ball [0.99, 1] closed directly by P1 ball transfer (k<=268.3, 282.4) meeting HF tails (R=180, 230)
+OK 7: Pillar 3 bridge 875/875 strips (396883 steps, min_dk=0.0349, min_slack/k2=0.00740) close 834 elementary gamma intervals with 0 gaps
+OK 8: Exact-spectrum cross-check 36/36 points, 317249 eigenvalues, 0 violations
+VERIFY_ALL_SEAMS: ALL PASS (complete_proof=true)

@@ -1,0 +1,42 @@
+'Polya3DOblate.cube_mono' does not depend on any axioms
+'Polya3DOblate.weyl_mono' does not depend on any axioms
+'Polya3DOblate.rect_closes' does not depend on any axioms
+'Polya3DOblate.dominating_spheroid_step' does not depend on any axioms
+'Polya3DOblate.backward_march_chain' does not depend on any axioms
+'Polya3DOblate.cell_lemma' does not depend on any axioms
+'Polya3DOblate.faber_krahn_zero' does not depend on any axioms
+'Polya3DOblate.chain_cover' does not depend on any axioms
+'Polya3DOblate.angular_integrand_u_mono' does not depend on any axioms
+'Polya3DOblate.radial_integrand_u_mono' does not depend on any axioms
+'Polya3DOblate.right_branch_shift_bound' depends on axioms: [propext]
+'Polya3DOblate.left_pair_midpoint_bound' depends on axioms: [propext]
+'Polya3DOblate.airy_eps_derivative_neg' depends on axioms: [propext]
+'Polya3DOblate.right_branch_prufer_g_bound_core' depends on axioms: [propext]
+'Polya3DOblate.oblate_box_monotonicity' does not depend on any axioms
+'Polya3DOblate.oblate_ball_transfer' does not depend on any axioms
+'Polya3DOblate.ball_table_antitone' depends on axioms: [propext]
+'Polya3DOblate.nearball_band1_ecc' does not depend on any axioms
+'Polya3DOblate.nearball_band1_closure' does not depend on any axioms
+'Polya3DOblate.nearball_band2_ecc' does not depend on any axioms
+'Polya3DOblate.nearball_band2_closure' does not depend on any axioms
+'Polya3DOblate.bridge_ball_overlaps' does not depend on any axioms
+'Polya3DOblate.hf3_thin_margin_pos' does not depend on any axioms
+'Polya3DOblate.lifted_tail_count' does not depend on any axioms
+'Polya3DOblate.nearball_tail_count' does not depend on any axioms
+'Polya3DOblate.all_tail_count' does not depend on any axioms
+'Polya3DOblate.all_tail_contiguous' does not depend on any axioms
+'Polya3DOblate.all_tail_span' does not depend on any axioms
+'Polya3DOblate.lifted_tail_peak_le_740' does not depend on any axioms
+'Polya3DOblate.lifted_tail_peak_attained' does not depend on any axioms
+'Polya3DOblate.all_tail_margins_pos' does not depend on any axioms
+'Polya3DOblate.seam_breakpoints_count' does not depend on any axioms
+'Polya3DOblate.seam_breakpoints_increasing' depends on axioms: [propext]
+'Polya3DOblate.seam_breakpoints_span' does not depend on any axioms
+'Polya3DOblate.bridge_total_strips' does not depend on any axioms
+'Polya3DOblate.bridge_total_steps' does not depend on any axioms
+'Polya3DOblate.lowk_interior_count_ok' does not depend on any axioms
+'Polya3DOblate.cert_digests_count' does not depend on any axioms
+'Polya3DOblate.cert_digests_valid_hex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Polya3DOblate.cert_pairs_o0_eq_o2' depends on axioms: [propext]
+'Polya3DOblate.polya_3d_oblate_master_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Polya3DOblate.concrete_rat_consistency_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

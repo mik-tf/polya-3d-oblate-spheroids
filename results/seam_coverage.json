@@ -1,0 +1,18 @@
+{
+  "complete_proof": true,
+  "version": "2.0",
+  "sha256_files_verified": 13,
+  "o0_eq_o2_pairs_verified": 4,
+  "lifted_tail_bands": 22,
+  "lifted_tail_peak_R": 740,
+  "lifted_tail_min_margin": 0.002283,
+  "bridge_strips": 875,
+  "bridge_steps": 396883,
+  "bridge_min_dk": 0.0349,
+  "bridge_min_slack_k2": 0.0074,
+  "bridge_elementary_intervals_checked": 834,
+  "lowk_interior_strips": 18,
+  "exact_probe_points": 36,
+  "exact_probe_eigenvalues": 317249,
+  "exact_probe_violations": 0
+}

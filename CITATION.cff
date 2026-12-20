@@ -1,23 +1,25 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Pólya's Conjecture for Three-Dimensional Oblate Spheroids: Certified Pillars, Compact Closure and a Lean 4 Assembly"
+title: "Pólya's Conjecture for Three-Dimensional Oblate Spheroids: Lifted Prüfer Bounds, Carlson Elliptic Certification and a Lean 4 Assembly"
 type: article
 authors:
   - family-names: Perreault
     given-names: Michaël
     orcid: "https://orcid.org/0009-0003-0017-7658"
     affiliation: "Independent researcher"
-date-released: "2026-12-16"
-version: "1.0.2"
+date-released: "2026-12-19"
+version: "2.0"
 doi: "10.5281/zenodo.25262622"
 repository-code: "https://github.com/mik-tf/polya-3d-oblate-spheroids"
 license: CC-BY-4.0
+abstract: "An unconditional computer-assisted proof of Pólya's Dirichlet eigenvalue inequality for every three-dimensional oblate spheroid and every spectral parameter. Version 2.0 corrects two statements of version 1.0.2 and replaces the GPU compact closure and interior Python tail with zero-libm directed-rounding C99 lifted-Prüfer and Carlson elliptic-integral certificates; see the Version history."
 keywords:
   - "Pólya's conjecture"
   - "Dirichlet Laplacian"
   - "eigenvalue counting function"
-  - "oblate spheroid"
-  - "Hellmann-Feynman theorem"
+  - "three-dimensional oblate spheroid"
+  - "lifted Prüfer phase"
+  - "Carlson symmetric elliptic integrals"
+  - "Vaaler majorant"
   - "interval arithmetic"
-  - "GPU certification"
   - "Lean 4"

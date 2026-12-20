@@ -39,14 +39,19 @@
 
 typedef struct { double lo, hi; } iv;
 
-static double up_add(volatile double a, volatile double b) { fesetround(FE_UPWARD); volatile double r = a + b; return r; }
-static double dn_add(volatile double a, volatile double b) { fesetround(FE_DOWNWARD); volatile double r = a + b; return r; }
-static double up_mul(volatile double a, volatile double b) { fesetround(FE_UPWARD); volatile double r = a * b; return r; }
-static double dn_mul(volatile double a, volatile double b) { fesetround(FE_DOWNWARD); volatile double r = a * b; return r; }
-static double up_div(volatile double a, volatile double b) { fesetround(FE_UPWARD); volatile double r = a / b; return r; }
-static double dn_div(volatile double a, volatile double b) { fesetround(FE_DOWNWARD); volatile double r = a / b; return r; }
-static double up_sqrt(volatile double a) { fesetround(FE_UPWARD); volatile double r = sqrt(a); return r; }
-static double dn_sqrt(volatile double a) { fesetround(FE_DOWNWARD); volatile double r = sqrt(a); return r; }
+/* Pure FE_UPWARD directed rounding (set once in main; dn_* via sign flip, zero fesetround in hot loops) */
+static double up_add(double a, double b) { return a + b; }
+static double dn_add(double a, double b) { return -((-a) + (-b)); }
+static double up_mul(double a, double b) { return a * b; }
+static double dn_mul(double a, double b) { return -((-a) * b); }
+static double up_div(double a, double b) { return a / b; }
+static double dn_div(double a, double b) { return -((-a) / b); }
+static double up_sqrt(double a) { return (a > 0.0) ? sqrt(a) : 0.0; }
+static double dn_sqrt(double a) {
+    if (!(a > 0.0)) return 0.0;
+    double s = sqrt(a);
+    return -((-a) / s);
+}
 
 static iv ivd(double x) { iv r = {x, x}; return r; }
 static iv iv_add(iv a, iv b) { iv r = {dn_add(a.lo, b.lo), up_add(a.hi, b.hi)}; return r; }
@@ -141,10 +146,23 @@ static double W_lo(double mu) {
     return dn_mul(c, m32);
 }
 
+static double dn_cbrt(double a) {
+    if (!(a > 0.0)) return 0.0;
+    double lo = 0.0, hi = (a > 1.0) ? a : 1.0;
+    while (dn_mul(dn_mul(hi, hi), hi) < a) hi = up_mul(hi, 2.0);
+    for (int it = 0; it < 58; it++) {
+        double md = 0.5 * up_add(lo, hi);
+        if (!(md > lo && md < hi)) break;
+        if (up_mul(up_mul(md, md), md) <= a) lo = md; else hi = md;
+    }
+    return lo;
+}
+
 int main(int argc, char **argv) {
+    if (fesetround(FE_UPWARD) != 0) { fprintf(stderr, "fesetround failed\n"); return 2; }
     IV_PI.lo = 3.141592653589793115997963468544185161590576171875; /* = M_PI < pi */
     IV_PI.hi = nextafter(IV_PI.lo, 4.0);                              /* > pi */
-    double mu_top = argc > 1 ? atof(argv[1]) : 40000.0;
+    double mu_top = argc > 1 ? atof(argv[1]) : 80000.0;
     double h = argc > 2 ? atof(argv[2]) : 0.0005;
     static const double emax_list[] = {0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40};
     /* exact decimal labels; numeric output below is printed under downward rounding on purpose
@@ -184,6 +202,13 @@ int main(int argc, char **argv) {
         mu = mu2;
         cells++;
     }
+    /* Precompute downward-rounded lambda_covered while FE_UPWARD is still active */
+    double lam_cov_arr[8];
+    for (i = 0; i < NE; i++) {
+        double g_c3_dn = dn_cbrt(gam_lo[i]);
+        double g23_dn = dn_mul(g_c3_dn, g_c3_dn);
+        lam_cov_arr[i] = dn_mul(mu_cert[i], g23_dn);
+    }
     fesetround(FE_TONEAREST);
     printf("{\n  \"certificate\": \"polya_3d_oblate_ball_transfer\",\n");
     printf("  \"method\": \"C99 fenv directed rounding, interval arccos via half-angle atan series, FLPS (3.2) zero bound, geometric mu grid\",\n");
@@ -193,11 +218,9 @@ int main(int argc, char **argv) {
     printf("  \"rows\": [\n");
     for (i = 0; i < NE; i++) {
         double g = gam_lo[i];
-        /* lambda bound: lambda <= mu_cert / a^2 = mu_cert * gamma^{2/3}; lower bound with gamma_lo */
-        double lam_cov = dn_mul(mu_cert[i], pow(g, 2.0 / 3.0) * (1.0 - 1e-15));
         fesetround(FE_DOWNWARD);
         printf("    {\"e_max\": %s, \"gamma_lo\": %.17g, \"mu_certified\": %.6f, \"lambda_covered_all_e\": %.3f, \"max_ratio_in_range\": %.9f}%s\n",
-               emax_str[i], g, mu_cert[i], lam_cov, ratio_max_upto[i], i + 1 < NE ? "," : "");
+               emax_str[i], g, mu_cert[i], lam_cov_arr[i], ratio_max_upto[i], i + 1 < NE ? "," : "");
     }
     printf("  ]\n}\n");
     return selftest ? 0 : 1;
