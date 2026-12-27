@@ -411,8 +411,11 @@ static int verify_eup_table(void) {
 
         double v = 0.0;
         for (int i = 0; i < N1; i++) {
-            fesetround(FE_UPWARD);   double x_hi = x0 + (-(double)i * dx_dn);
-            fesetround(FE_DOWNWARD); double x_lo = x0 - (double)(i + 1) * dx_up;
+            fesetround(FE_UPWARD);
+            double x_hi = x0 + (-(double)i * dx_dn);
+            double step_up = (double)(i + 1) * dx_up;
+            fesetround(FE_DOWNWARD);
+            double x_lo = x0 - step_up;
             if (x_lo < 0.0) x_lo = 0.0;
             fesetround(FE_UPWARD);   double ex1 = 0.5 * eps * x_hi, ex2 = 2.0 * eps * x_hi;
             fesetround(FE_DOWNWARD);
